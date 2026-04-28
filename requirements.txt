@@ -1,0 +1,10 @@
+streamlit
+plotly
+pandas
+numpy
+scikit-learn
+google-genai
+python-dotenv
+requests
+searoute
+reportlab
